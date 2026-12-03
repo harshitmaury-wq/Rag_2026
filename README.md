@@ -31,6 +31,4 @@ Naive vector-only RAG struggles with relational joins, numeric aggregations, and
 pytest -v
 ```
 
-## Deploy for Free
-- **Streamlit Community Cloud:** Push this repo to GitHub and deploy `app.py` (set `GEMINI_API_KEY` in Secrets).
-- **Render / Railway / Hugging Face Spaces:** Use the included `Dockerfile`.
+
