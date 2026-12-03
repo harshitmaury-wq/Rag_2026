@@ -1,0 +1,1 @@
+"""MWI Forensic Copilot package."""
